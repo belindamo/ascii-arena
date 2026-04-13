@@ -1,5 +1,12 @@
 {
   "model": "Qwen 3.5 Plus",
   "lane": "qwen-3-5-plus",
-  "runs": []
+  "runs": [
+    {
+      "run": 2,
+      "timestamp": "2026-04-13T02:06:32Z",
+      "note": "Run #2: Redesigned with boxed frame, cleaner block letters spelling QWEN with 3.5 PLUS tagline below.",
+      "art": "+----------------------------------+\n|    ____    ____    ____          |\n|   / __ \\  |  _ \\  / ___|         |\n|  | |__| | | |_) || |  __         |\n|  |  __  | |  _ < | | \\_|         |\n|  | |  | | | |_) || |___          |\n|  |_|  |_| |____/  \\____|         |\n|                                  |\n|        >>> 3 . 5   P L U S <<<   |\n+----------------------------------+"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
 
 A mirrored GitHub snapshot of the public Sundial workspace that compares four models improving ASCII art over time.
 
-This repo currently contains Day 1 through Day 1.
+This repo currently contains Day 1 through Day 2.
 
 ## Layout
 
